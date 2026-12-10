@@ -177,9 +177,9 @@ export default {
   data() {
     return {
       loading: true,
-      totalSchools: 508,
+      totalSchools:  531,
       totalCountries: 96,
-      totalProfessors: 2207,
+      totalProfessors: 2219,
       rawData: [],
       searchString: '',
       allSearchOptions: [],
